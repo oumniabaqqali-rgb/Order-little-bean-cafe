@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Little Bean cafe</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <style>
+        /* Codingal colours, font and the frame of the page. Dark mode later only changes these variables */
+        :root {
+            --bg: #8eca98;
+            --tint: #ecfae9;
+            --text: #333333;
+            --muted: #666666;
+            --line: #d8dde6;
+            --orange: #349c04;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 72px;
+        }
+
+        body {
+            padding-top: 56px;
+            background: var(--bg);
+            color: var(--text);
+            font-family: 'Montserrat', Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        .navbar-brand {
+            font-weight: 600;
+        }
+
+        h1 {
+            font-size: clamp(2.2rem, 5vw, 3.5rem);
+            font-weight: 700;
+            line-height: 1.15;
+            letter-spacing: -1px;
+        }
+
+        .label {
+            font-size: 0.7rem;
+            font-weight: 600;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--muted);
+        }
+
+        .hl {
+            box-shadow: inset 0 -0.25em var(--orange);
+        }
+
+        .rule {
+            border-top: 1px solid var(--line);
+        }
+
+        .navbar {
+            background: var(--bg);
+            border-bottom: 1px solid var(--line);
+        }
+
+        .navbar-light .navbar-brand,
+        .navbar-light .navbar-nav .nav-link,
+        .navbar-light .navbar-nav .nav-link:hover {
+            color: var(--text);
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        .navbar-light .navbar-nav .nav-link.active {
+            color: var(--text);
+            box-shadow: inset 0 -3px var(--orange);
+        }
+
+        .btn {
+            border-radius: 8px;
+            font-weight: 600;
+            padding: 10px 28px;
+        }
+
+        .btn-primary {
+            background: var(--orange);
+            border-color: var(--orange);
+            color: #cbf5cf;
+        }
+
+        .btn-primary:hover {
+            background: #349c04;
+            border-color: #349c04;
+        }
+
+        .btn-outline-primary {
+            border-color: var(--orange);
+            color: var(--orange);
+            background: var(--bg);
+        }
+
+        .btn-outline-primary:hover {
+            background: #d6ffd5;
+            border-color: var(--orange);
+            color: var(--orange);
+        }
+
+
+        header {
+            background: var(--tint);
+        }
+
+        footer {
+            border-top: 1px solid var(--line);
+            color: var(--muted);
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <nav id="nav" class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+
+            <a class="navbar-brand" href="#home">Coffee</a>
+
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#links"
+                aria-controls="links" aria-expanded="false" aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="links">
+                <ul class="navbar-nav ml-auto align-items-lg-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#journey">Journey</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#order">Order</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- hero with a picture of you. the greeting line is set by script.js -->
+        <header id="home">
+            <div class="container pt-5">
+                <div class="row align-items-end">
+                    <div class="col-lg-7 mb-5 pb-lg-5">
+                        <p id="greeting" class="label">Welcome to my cafe</p>
+                        <h1 class="mb-4">I am the manager . I created this cafe from scratch <span class="hl">serious
+                                work</span></h1>
+                        <p class="lead mb-4">Client in the neightborhood . I once came to this cafe and nothing was as
+                            delicious as their food.</p>
+                        <a class="btn btn-primary mr-2 mb-2" href="#projects">Our Menu</a><a
+                            class="btn btn-outline-primary mb-2" href="#contact">Contact us</a>
+                    </div>
+                    <div class="col-lg-5">
+                        <img src="https://i.pinimg.com/736x/40/17/96/401796ba5c87249e2cda60313ca1f288.jpg"
+                            class="img-fluid"
+                            alt="Illustration of Cody, a smiling student with glasses and curly hair, in front of a purple shape"
+                            width="500px" height="500px">
+                    </div>
+                </div>
+            </div>
+        </header>
+        <section id="about" class="py-5">
+            <div class="container">
+                <div class="row rule pt-4">
+                    <div class="col-md-3 mb-3">
+                        <p class="label">ABout</p>
+                    </div>
+                    <div class="col-md-9">
+                        <p class="big"> W built this cafe from scratch and we are so proud and happy to be the owners of
+                            it </p>
+                        <p class="mt-4"><span class="label">Fun fact</span><br>Did you know that if you take a drink
+                            from our menu your stress level distinguishes by 20 percent</p>
+                        <img src="https://i.pinimg.com/1200x/bc/73/d6/bc73d6148e246ea1ab1f23219aae07c3.jpg"
+                            width="250px" height="250px">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="journey" class="py-5">
+            <div class="container">
+                <div class="row rule pt-4">
+                    <div class="col-md-3 mb-3">
+                        <p class="label">Journey</p>
+                    </div>
+                    <div class="col-md-9">
+                        <h2 class="mb-4">How we got here</h2>
+                        <ol class="timeline list-unstyled">
+                            <li>
+                                <p class="labelmb-1">Step 1</p>
+                                <h5>Research and analyse</h5>
+                                <p>I started analysing and researching information about this project making sur it was
+                                    the right idea</p>
+                                <img src="https://i.pinimg.com/1200x/ac/9a/bd/ac9abd27d9083e4f7d4c6c760d64fb37.jpg"
+                                    width="250px" height="250px">
+                            </li>
+                            <li>
+                                <p class="labelmb-1">Step 2</p>
+                                <h5>Development of ideas</h5>
+                                <p>Developed my ideas</p>
+                                <img src="https://i.pinimg.com/736x/41/fd/24/41fd248058e36ce8675b219d5a7e9bd9.jpg"
+                                    width="250px" height="250px">
+                            </li>
+                            <li>
+                                <p class="labelmb-1">Step 3</p>
+                                <h5>Creation of the solution</h5>
+                                <p>Started bringing to life my cafe</p>
+                                <img src="https://i.pinimg.com/736x/95/cf/c2/95cfc25ee2f12a4c2bbbf6d4306662b9.jpg"
+                                    width="250px" height="250px">
+                            </li>
+                            <li>
+                                <p class="labelmb-1">Step 4</p>
+                                <h5>Assessment</h5>
+                                <p>I started eveluating my work and seeing if it's working</p>
+                                <img src="https://i.pinimg.com/originals/f3/7c/90/f37c908940bb4b0108f2f987fc858bdc.gif"
+                                    width="250px" height="250px">
+                            </li>
+                        </ol>
+    </main>
+        <section id="order" class="py-5">
+            <div class="container">
+                <div class="row rule pt-4">
+                    <div class="col-md-3 mb-3">
+                        <p class="label">Order</p>
+                    </div>
+                    <div class="col-md-9">
+    <form id="form" class="col-lg-8 px-0" novalidate>
+        <div class="form-group">
+            <label for="name" class="label">Name</label>
+            <input class="form-control" id="name">
+            <div class="invalid-feedback">Enter at least 2 letters.</div>
+        </div>
+        <div class="form-group">
+            <label for="email" class="label">Email</label>
+            <input class="form-control" id="email">
+            <div class="invalid-feedback">Enter a valid email address.</div>
+        </div>
+        <div class="form-group">
+            <label for="message" class="label">Your order</label>
+            <textarea class="form-control" id="message" rows="3"></textarea>
+            <div class="invalid-feedback">Write at least 10 characters, for example: 1 cappuccino and 1 croissant.</div>
+        </div>
+        <button class="btn btn-primary">Send order</button>
+        
+        
+    </form>
+    <script>
+        const SHOP_EMAIL = 'your.email@example.com'; // change this to an address an adult agrees to show
+        const form = document.getElementById('form');
+        const nameBox = document.getElementById('name');
+        const emailBox = document.getElementById('email');
+        const messageBox = document.getElementById('message');
+        form.addEventListener('submit', function (event) {
+                event.preventDefault();
+                
+                
+                const nameOk = nameBox.value.trim().length >= 2;
+            const emailOk = emailBox.value.includes('@');
+            const messageOk = messageBox.value.trim().length >= 10;
+            nameBox.classList.toggle('is-invalid', !nameOk);
+            emailBox.classList.toggle('is-invalid', !emailOk);
+            messageBox.classList.toggle('is-invalid', !messageOk);
+            
+            if (nameOk && emailOk && messageOk) {
+                const subject = 'Order from ' + nameBox.value.trim();
+                const body = messageBox.value.trim() + '\n\nFrom: ' + emailBox.value.trim();
+                window.location.href = 'mailto:' + SHOP_EMAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+                form.reset();
+            }
+            const hour = new Date().getHours();
+            let greeting = 'Good evening';
+            if (hour < 12) greeting = 'Good morning';
+            else if (hour < 18) greeting = 'Good afternoon';
+            document.getElementById('greeting').textContent = greeting + ', welcome to Little Bean Cafe';
+            }
+            )
+    </script>
+ 
+    <!-- footer -->
+    <footer class="py-4 text-center">&copy; <span id="year"></span> Cody. Built with HTML, CSS, Bootstrap and
+        JavaScript.
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+
+        // footer year
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+    </script>
+
+</body>
+
+</html>
